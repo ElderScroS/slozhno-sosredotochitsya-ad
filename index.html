@@ -1,40 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#000028" />
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <title>Сложно сосредоточиться</title>
-    <script src="./scripts/script.js"></script>
+    <script src="./scripts/script.js" defer></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
-      <nav class="header__theme-menu">
+      <span class="rec-decor" aria-hidden="true">REC</span>
+      <nav class="header__theme-menu" aria-label="Выбор темы">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_light"
-            >
-              День
-            </button>
+            <button class="header__theme-menu-button header__theme-menu-button_type_light" type="button">День</button>
           </li>
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
-              disabled
-            >
-              Авто
-            </button>
+            <button class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto" type="button" disabled>Авто</button>
           </li>
           <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_dark"
-            >
-              Неон
-            </button>
+            <button class="header__theme-menu-button header__theme-menu-button_type_dark" type="button">Неон</button>
           </li>
         </ul>
       </nav>
+      <h1 class="page-title shadow-decor">no focus</h1>
+      <p class="header__title title-decor">Что делать, когда не можешь делать ничего<br />Или почему нам так сложно сконцентрироваться, особенно когда очень надо</p>
     </header>
+
+    <main class="main">
+      <section class="section">
+        <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+        <div class="section__content">
+          <article class="article">
+            <h3 class="article__title title-decor">Многозадачность</h3>
+            <div class="article__text">
+              <p>Особенно сложно сосредоточиться, когда задач много и все они важные. Привычка делать несколько дел одновременно мешает уделять внимание каждому из них.</p>
+              <p>Исследователи выяснили, что мозгу тяжело переключаться между задачами. А когда вы всё время отвлекаетесь, работа занимает больше времени.</p>
+            </div>
+          </article>
+          <article class="article">
+            <h3 class="article__title title-decor">Недостаток сна</h3>
+            <div class="article__text">
+              <p>Когда вы не высыпаетесь, мозг хуже справляется с концентрацией. Становится труднее запоминать информацию, принимать решения и сохранять внимание.</p>
+              <p>Если есть возможность, начните с простого: выделите время на отдых и попробуйте наладить режим сна.</p>
+            </div>
+          </article>
+          <article class="article">
+            <h3 class="article__title title-decor">Стресс и тревога</h3>
+            <div class="article__text">
+              <p>Тревожные мысли забирают внимание и силы. Иногда кажется, что нужно срочно решить всё сразу, и от этого начать ещё сложнее.</p>
+              <p>Попробуйте записать, что вас беспокоит, и выбрать одно небольшое дело, с которого можно начать.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">Что помогает сосредоточиться</h2>
+        <div class="section__content">
+          <h3 class="article__title title-decor">Представьте небо</h3>
+          <article class="article">
+            <h4 class="article__title title-decor article__title_regular">Небольшие перерывы</h4>
+            <div class="article__text">
+              <p>Не обязательно работать без остановки. Короткий перерыв помогает переключиться и вернуться к задаче со свежим взглядом.</p>
+            </div>
+          </article>
+          <article class="article">
+            <h4 class="article__title title-decor article__title_regular">Музыка</h4>
+            <div class="article__text">
+              <p>Кому-то помогает тишина, а кому-то — музыка без слов. Попробуйте разные варианты и выберите тот, который не отвлекает именно вас.</p>
+            </div>
+          </article>
+          <article class="article">
+            <h4 class="article__title title-decor article__title_regular">Прогулка</h4>
+            <div class="article__text">
+              <p>Даже короткая прогулка помогает сменить обстановку. Посмотрите на небо и облака, пройдитесь вокруг дома — иногда этого достаточно, чтобы немного перезагрузиться.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">Как не мешать себе работать</h2>
+        <div class="section__content">
+          <h3 class="article__title title-decor">Сверхзадачи</h3>
+          <article class="article">
+            <h4 class="article__title title-decor article__title_regular">Не требуйте от себя всего сразу</h4>
+            <div class="article__text">
+              <p>Большая задача может пугать. Разбейте её на понятные шаги и начните с самого простого.</p>
+            </div>
+          </article>
+          <article class="article">
+            <h4 class="article__title title-decor article__title_regular">Не ругайте себя за отвлечения</h4>
+            <div class="article__text">
+              <p>Внимание не может быть одинаковым весь день. Если отвлеклись, спокойно вернитесь к задаче и продолжайте с того места, где остановились.</p>
+            </div>
+          </article>
+          <article class="article">
+            <h4 class="article__title title-decor article__title_regular">Уберите лишнее</h4>
+            <div class="article__text">
+              <p>Закройте ненужные вкладки и отложите телефон. Чем меньше вокруг отвлекающих сигналов, тем легче удерживать внимание.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery" aria-labelledby="gallery-title">
+        <h2 class="gallery__title title-decor" id="gallery-title">А можно в картинках?</h2>
+        <ul class="gallery__list">
+          <li class="gallery__item gallery__item_sunset"><img src="./images/sunset.png" alt="Розово-оранжевое небо на закате" loading="lazy" /></li>
+          <li class="gallery__item gallery__item_ice-cream"><img src="./images/ice-cream.png" alt="Яркое мороженое" loading="lazy" /></li>
+          <li class="gallery__item gallery__item_tape"><img src="./images/tape.png" alt="Кассета с аудиозаписью" loading="lazy" /></li>
+          <li class="gallery__item gallery__item_books"><img src="./images/books.png" alt="Книги, разложенные стопкой" loading="lazy" /></li>
+          <li class="gallery__item gallery__item_street"><img src="./images/street.png" alt="Улица, залитая солнечным светом" loading="lazy" /></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <h2 class="page-title shadow-decor">focus</h2>
+    </footer>
   </body>
 </html>
